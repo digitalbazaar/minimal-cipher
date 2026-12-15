@@ -1,5 +1,10 @@
 # minimal-cipher ChangeLog
 
+## 6.1.2 - 2026-mm-dd
+
+### Fixed
+- Sanitize P-256 `epk`.
+
 ## 6.1.1 - 2026-06-04
 
 ### Changed
